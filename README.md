@@ -305,3 +305,15 @@ I wanted full control over my family's command center:
 MIT - Do whatever you want with it.
 
 <img src="https://raw.githubusercontent.com/nicedreamzapp/Family-Planner/6a4bef0b434ce74049b96cfcc285ee6549d1b010/assets/readme/s06-rule.svg" width="100%" alt="">
+
+<!-- ND-MORE:START -->
+
+---
+
+### More from Nice Dreamz LLC
+
+This project is one of many open source tools, apps and hardware builds from Nice Dreamz LLC.
+
+**[See every project and app →](https://nicedreamzwholesale.com/software/)** · [This project's page](https://nicedreamzwholesale.com/software/family-planner/) · [Local AI models](https://nicedreamzwholesale.com/software/local-ai-models/) · [Work with me](https://nicedreamzwholesale.com/software/work-with-me/) · [claude-code-local](https://github.com/nicedreamzapp/claude-code-local)
+
+<!-- ND-MORE:END -->
